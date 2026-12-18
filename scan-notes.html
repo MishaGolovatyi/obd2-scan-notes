@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>OBD2 scan notes for a repair visit | RPM Cloud</title>
+<style>
+*{box-sizing:border-box}
+body{font:16px/1.4 Arial,sans-serif;color:#172b3d;margin:0;background:#edf3f6}
+main{max-width:840px;margin:2rem auto;background:#fff;padding:clamp(1.1rem,5vw,3.2rem)}
+h1,h2,p{margin:0}
+h1{font-size:2.4em;letter-spacing:-.04em;margin-top:8px}
+h2{font-size:1.28em;letter-spacing:-.02em;border-top:1px solid #a6bfca;padding-top:.65em;margin:1.25em 0 .5em}
+b,a,.brand{color:#07696a}
+b{margin-right:1em}
+.brand{font-size:.8em;font-weight:bold;text-transform:uppercase;letter-spacing:.12em;border-top:4px solid;padding-top:1em}
+p,footer{color:#40596c}
+header p,p.small,footer{font-size:.9em}
+.screen{background:#eef7f6;padding:1em;margin-top:1em}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2em;margin:1em 0}
+.trio{grid-template-columns:1fr 2fr 1.5fr}
+.values{grid-template-columns:repeat(5,minmax(0,1fr))}
+label,th{font-size:.92em;font-weight:bold}
+input,select,textarea{display:block;font:inherit;font-weight:400;width:100%;height:2.35em;padding:.3em .1em;border:none;border-bottom:1px solid #617d8f;border-radius:0;background:#fff;color:#13283b}
+textarea{height:4.65em;resize:vertical}
+:focus-visible{outline:3px solid #0f6f72;outline-offset:1px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin:.75em 0}
+th,td{padding:.36em .5em;text-align:left}
+thead th{background:#eaf2f4;color:#154556}
+th:first-child{width:20%}
+th:nth-child(2){width:36%}
+footer{margin-top:1.65em;border-top:2px solid #172b3d;padding-top:1em}
+footer p+p{margin-top:.4em}
+@media screen and (max-width:660px){
+ main{margin:0}.row,.trio,.values{grid-template-columns:1fr;gap:.85em}
+ thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ table,tbody,tr,td,th{display:block;width:100%!important;padding:0}
+ tr{margin:1.1em 0}th{color:#07696a}
+ td:before{display:block;content:attr(data-title);font-size:.82em;font-weight:bold;margin-top:.6em}
+ footer a{overflow-wrap:anywhere}h1{font-size:2em}
+}
+@page{size:auto;margin:12mm}
+@media print{
+ body{font-size:10pt;line-height:1.32;background:white}
+ main{padding:0;max-width:none;margin:0}
+ .screen{display:none}
+ h1{font-size:24pt}
+ h2{margin-top:.85em;padding-top:.5em}
+ .row{gap:.9em;margin:.8em 0}
+ th,td{padding:.28em .5em}
+ select{appearance:none}
+ :focus-visible{outline:none;caret-color:transparent}
+ textarea{resize:none}
+ footer{margin-top:1.15em;padding-top:.8em}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand">RPM Cloud &nbsp; / &nbsp; Driver worksheet</div>
+<h1>OBD2 scan notes</h1>
+<p>Use one sheet per controller. Keep the original scan. Only take notes when safely parked.</p>
+<p class="screen">Print a blank page or type into the fields first. This offline page has no scripts or upload. Print or save a private PDF before closing it. Check the print preview for clipped entries.</p>
+</header>
+<h2><b>01</b>What happened?</h2>
+<div class="row trio">
+<label>Date and time<input autocomplete="off"></label>
+<label>Vehicle year, model and engine<input autocomplete="off"></label>
+<label>Scanner and module<input autocomplete="off"></label>
+</div>
+<div class="row">
+<label>Check engine light<select autocomplete="off"><option></option><option>Off</option><option>Steady</option><option>Flashing</option><option>Unknown</option></select></label>
+<label>Symptom and conditions<input autocomplete="off"></label>
+</div>
+<h2><b>02</b>What did the scanner return?</h2>
+<p class="small">Choose one status per list. Copy the full codes, including letters and zeros. Keep a timeout separate from zero.</p>
+<table>
+<thead><tr><th scope="col">Code list</th><th scope="col">Status</th><th scope="col">Codes or scanner message</th></tr></thead>
+<tbody>
+<tr><th scope="row">Stored</th><td data-title="Status"><select aria-label="Stored status" autocomplete="off"><option></option><option>Codes returned</option><option>Checked, none</option><option>No response</option><option>Unsupported</option><option>Not checked</option></select></td><td data-title="Codes or scanner message"><input aria-label="Stored codes or message" autocomplete="off"></td></tr>
+<tr><th scope="row">Pending</th><td data-title="Status"><select aria-label="Pending status" autocomplete="off"><option></option><option>Codes returned</option><option>Checked, none</option><option>No response</option><option>Unsupported</option><option>Not checked</option></select></td><td data-title="Codes or scanner message"><input aria-label="Pending codes or message" autocomplete="off"></td></tr>
+<tr><th scope="row">Permanent</th><td data-title="Status"><select aria-label="Permanent status" autocomplete="off"><option></option><option>Codes returned</option><option>Checked, none</option><option>No response</option><option>Unsupported</option><option>Not checked</option></select></td><td data-title="Codes or scanner message"><input aria-label="Permanent codes or message" autocomplete="off"></td></tr>
+</tbody>
+</table>
+<p class="small"><strong>Status options</strong> &nbsp; Codes returned &nbsp; / &nbsp; Checked, none &nbsp; / &nbsp; No response &nbsp; / &nbsp; Unsupported &nbsp; / &nbsp; Not checked</p>
+<h2><b>03</b>Freeze frame and readiness</h2>
+<p class="small">Keep readings from one saved snapshot together. Record units. Leave missing values blank.</p>
+<div class="row values">
+<label>Linked code<input autocomplete="off"></label>
+<label>Engine rpm<input autocomplete="off"></label>
+<label>Speed + unit<input autocomplete="off"></label>
+<label>Coolant + unit<input autocomplete="off"></label>
+<label>Load (%)<input autocomplete="off"></label>
+</div>
+<div class="row">
+<label>Incomplete readiness monitors<input autocomplete="off"></label>
+<label>Recent battery work, clearing or repairs<input autocomplete="off"></label>
+</div>
+<h2><b>04</b>What should the shop verify?</h2>
+<label>Which test would confirm the cause? What did this scan leave out?<textarea autocomplete="off"></textarea></label>
+<footer>
+<p>Follow your owner’s manual and seek qualified help for a warning. Keep your completed sheet private.</p>
+<p><strong>Build a report online &nbsp; </strong><a href="https://myrpmcloud.com/obd2-scan-report">myrpmcloud.com/obd2-scan-report</a></p>
+</footer>
+</main>
+</body>
+</html>

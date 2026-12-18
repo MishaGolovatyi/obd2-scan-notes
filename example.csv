@@ -1,0 +1,2 @@
+local_label,condition,lamp,symptom,module,stored_status,stored_codes,pending_status,pending_codes,permanent_status,permanent_codes,frame_code,engine_rpm,speed,speed_unit,coolant,coolant_unit,load_pct,readiness,recent_reset,question
+Sample A,Warm idle,Steady,Rough idle,Engine,Codes returned,P0302,"Checked, none",,No response,,P0302,845,0,mph,190,°F,21,Some incomplete,Unknown,Can you confirm the missing list and check the cause of the cylinder 2 misfire?
