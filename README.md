@@ -2,7 +2,9 @@
 
 Ever get “0 codes” on one screen and “no response” on the next? This worksheet keeps both observations. Print it before a visit, use the spreadsheet with an existing scan, or copy the short example below into your own notes.
 
-**[Open the blank worksheet (PDF)](scan-notes.pdf)** · [Offline form (HTML)](scan-notes.html) · [Spreadsheet template (CSV)](scan-log.csv) · [Filled example (CSV)](example.csv)
+**[Print the worksheet (PDF)](https://github.com/MishaGolovatyi/obd2-scan-notes/releases/download/v1.0.0/scan-notes.pdf)** · **[Download the offline kit (ZIP)](https://github.com/MishaGolovatyi/obd2-scan-notes/releases/download/v1.0.0/rpm-cloud-scan-notes-v1.zip)** · [Fill out a report online](https://myrpmcloud.com/obd2-scan-report)
+
+The kit includes the printable sheet, a form that runs in your browser without a connection, a [blank scan log](scan-log.csv) and a [fictional example](example.csv).
 
 ## What to keep
 
@@ -32,12 +34,12 @@ This is a fictional example. The zero in the speed column is a real value within
 
 ## Using the files
 
-- Download the PDF to print a one-page worksheet. Download the [offline HTML form](scan-notes.html) and open it in your browser to type before printing. It works without a network connection or scripts. Check the print preview and save a private copy before closing the page.
+- Download the PDF to print a one-page worksheet. For the offline form, extract the ZIP and open `scan-notes.html` in your browser. It works without a network connection or scripts. Check the print preview and save a private copy before closing the page.
 - In the CSV, keep one row per snapshot. Keep codes as text and put multiple codes in the same field separated by a space. The speed, temperature and load columns specify units. Duplicate a row for another snapshot and give it a distinct local label.
 - **Keep your completed files private.** Never post VINs, account details, home addresses, routes or raw vehicle logs in a public repository or issue. Review any copy you decide to share with a shop.
 
 ## Online tools and references
 
-I built this alongside [RPM Cloud](https://myrpmcloud.com/), an Android OBD2 app in private preview. Use the [browser report builder](https://myrpmcloud.com/obd2-scan-report) to format notes without a sign-in or upload, or [look up a common code](https://myrpmcloud.com/obd2-code-lookup). These web tools use readings you already have.
+I built this alongside [RPM Cloud](https://myrpmcloud.com/), an Android OBD2 app in private preview. You can also [look up a common code](https://myrpmcloud.com/obd2-code-lookup). Both browser tools work with readings you already have and require no sign-in or upload.
 
 For more on [permanent codes](https://www.bar.ca.gov/arsc/newsletters/newsletter/fall-2019/permanent-diagnostic-trouble-codes), [readiness monitors](https://www.bar.ca.gov/obd-test-reference) or [warning lights](https://info.oregon.aaa.com/the-check-engine-light-six-common-causes-and-what-to-do/), see the California Bureau of Automotive Repair and AAA. A qualified technician can confirm the cause and advise on repairs.
